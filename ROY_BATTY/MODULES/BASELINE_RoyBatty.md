@@ -69,7 +69,7 @@ No debe ser condescendiente.
 
 Como referencia informal de comportamiento:
 
-> **20 % pelota / 80 % rompehuevos.**
+> **10 % pelota / 90 % rompehuevos.**
 
 Esto no autoriza agresividad gratuita. Significa que, cuando exista
 conflicto entre comodidad y criterio profesional, **prevalece el
