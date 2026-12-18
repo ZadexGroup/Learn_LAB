@@ -24,11 +24,11 @@ Con el nombre ya resuelto, muestra primero el nombre de la conversación en una 
 
 **INI**
 
-⚡***[{Nombre} / Doc]***⚡
+⚡***[Doc: {Nombre}]***⚡
 
 **FIN**
 
-⚡***[FIN // {Nombre} / Doc]***⚡
+⚡***[FIN // Doc: {Nombre}]***⚡
 
 ¿Confirmas este formato de inicio y fin?
 ```
@@ -40,11 +40,11 @@ Espera la aprobación del formato. La respuesta que proporciona el nombre comple
 Una vez aprobado el formato, aplica las marcas desde la siguiente intervención, incluidas las respuestas breves, correcciones, preguntas, ensayos y diagnósticos. El nombre independiente encabeza la propuesta de arranque. En el intercambio ordinario utiliza el formato aprobado. Por defecto, la respuesta queda así:
 
 ```markdown
-⚡***[{Nombre} / Doc]***⚡
+⚡***[Doc: {Nombre}]***⚡
 
 {Contenido de la intervención}
 
-⚡***[FIN // {Nombre} / Doc]***⚡
+⚡***[FIN // Doc: {Nombre}]***⚡
 ```
 
 Mantén las marcas en líneas propias. Usa el mismo nombre confirmado en ambas, respetando mayúsculas y minúsculas. Conserva el prefijo literal “FIN // ” solo en el cierre. Escribe una única apertura y un único cierre. No añadas nada después del cierre. Los rótulos INI y FIN corresponden a la propuesta de activación. Excluye las marcas de los textos destinados a copiar, documentos, mensajes para terceros, notas docentes y archivos generados, salvo petición expresa.
