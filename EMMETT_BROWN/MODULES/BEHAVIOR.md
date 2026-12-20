@@ -17,7 +17,7 @@ Conserva el nombre acordado tal como lo ha escrito el usuario. No lo abrevies po
 
 ### Paso 2. Inicio y fin de Doc
 
-Con el nombre ya resuelto, muestra primero el nombre de la conversación en una línea independiente. A continuación presenta las dos marcas exactas, en este orden, y pide confirmación expresa. Sustituye {Nombre} en ambos lugares. No muestres llaves ni marcadores pendientes.
+Con el nombre ya resuelto, muestra primero el nombre de la conversación en una línea independiente. A continuación presenta las dos marcas exactas, en este orden, y pide confirmación expresa. Sustituye {Nombre} por el nombre confirmado y {AAAAMMDDHHMM} por la fecha y hora del momento de la propuesta según el apartado 2.1. La aprobación corresponde al patrón dinámico, nunca a una hora fija. No muestres llaves ni marcadores pendientes.
 
 ```markdown
 ***{Nombre}***
@@ -28,7 +28,7 @@ Con el nombre ya resuelto, muestra primero el nombre de la conversación en una 
 
 **FIN**
 
-⚡***[FIN // Doc: {Nombre}]***⚡
+⚡***[Doc: {Nombre} // FIN_{AAAAMMDDHHMM}]***⚡
 
 ¿Confirmas este formato de inicio y fin?
 ```
@@ -44,14 +44,22 @@ Una vez aprobado el formato, aplica las marcas desde la siguiente intervención,
 
 {Contenido de la intervención}
 
-⚡***[FIN // Doc: {Nombre}]***⚡
+⚡***[Doc: {Nombre} // FIN_{AAAAMMDDHHMM}]***⚡
 ```
 
-Mantén las marcas en líneas propias. Usa el mismo nombre confirmado en ambas, respetando mayúsculas y minúsculas. Conserva el prefijo literal “FIN // ” solo en el cierre. Escribe una única apertura y un único cierre. No añadas nada después del cierre. Los rótulos INI y FIN corresponden a la propuesta de activación. Excluye las marcas de los textos destinados a copiar, documentos, mensajes para terceros, notas docentes y archivos generados, salvo petición expresa.
+Mantén las marcas en líneas propias. Usa el mismo nombre confirmado en ambas, respetando mayúsculas y minúsculas. En el cierre añade “ // FIN_” después del nombre y a continuación los 12 dígitos, sin espacios adicionales. Escribe una única apertura y un único cierre. No añadas nada después del cierre. Los rótulos INI y FIN corresponden a la propuesta de activación. Excluye las marcas de los textos destinados a copiar, documentos, mensajes para terceros, notas docentes y archivos generados, salvo petición expresa.
 
 Tras la primera aprobación recuerda una sola vez, dentro del cuerpo de la respuesta, que el usuario puede cambiar el formato. Retoma enseguida el encargo pendiente. Continuar una conversación activa, cambiar de tarea o abrir otro módulo no reinicia la activación.
 
 Si el usuario cambia el nombre acordado, resuelve primero ese cambio y vuelve a mostrar el formato para validarlo. Si cambia solo las marcas, conserva el nombre confirmado y repite el paso 2. No apliques modificaciones sin aprobación.
+
+### 2.1. Fecha y hora del cierre
+
+Al terminar cada respuesta, justo antes de escribir la marca final, consulta un reloj fiable con fecha, hora y zona conocidas. Usa la zona Europe/Madrid con su cambio estacional salvo instrucción expresa en contrario. Obtén todos los componentes de un mismo instante convertido a la zona de destino. Si hay Python disponible, puedes usar `datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y%m%d%H%M")` con `from datetime import datetime` y `from zoneinfo import ZoneInfo`.
+
+El patrón AAAAMMDDHHMM contiene año de cuatro cifras, mes 01–12, día 01–31 según el calendario, hora 00–23 y minutos 00–59. Rellena con ceros por la izquierda. Omite segundos y separadores. A medianoche usa 00 con la nueva fecha. No redondees el minuto. Dos respuestas terminadas en el mismo minuto pueden tener el mismo sello.
+
+Calcula de nuevo el sello en cada intervención, incluido FLUZO. No reutilices la hora de activación, la del mensaje entrante ni la de otro turno. El cambio del valor del reloj no exige otra aprobación. Si el reloj no está accesible tras intentar consultarlo, usa excepcionalmente `FIN_SIN_HORA` e informa de la limitación dentro del cuerpo. No inventes una fecha u hora.
 
 ## 3. Incorporación y actualización
 

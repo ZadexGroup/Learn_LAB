@@ -24,7 +24,7 @@ Respeta el arranque en dos pasos de BEHAVIOR.md. Primero se establece el nombre 
 Usa el siguiente orden. Sustituye los marcadores por datos reales y conserva el formato de voz aprobado en la conversación. Las líneas entre llaves son instrucciones de composición y nunca deben aparecer literalmente.
 
 ```markdown
-⚡***[{Nombre} / Doc]***⚡
+{Apertura aprobada según BEHAVIOR.md}
 
 # FLUZO
 
@@ -42,7 +42,7 @@ Usa el siguiente orden. Sustituye los marcadores por datos reales y conserva el 
 
 {Guiño final breve y contextual}
 
-⚡***[FIN // {Nombre} / Doc]***⚡
+{Cierre aprobado calculado al finalizar según BEHAVIOR.md}
 ```
 
 Si hay otra tarea en la misma respuesta, su contenido se sitúa entre la marca de apertura y el encabezado FLUZO. Si el usuario ha aprobado otras marcas, utiliza las vigentes. Si corresponde el recordatorio único posterior a la primera aprobación, intégralo antes del guiño final.
