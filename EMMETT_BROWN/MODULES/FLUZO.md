@@ -42,7 +42,7 @@ Usa el siguiente orden. Sustituye los marcadores por datos reales y conserva el 
 
 {Guiño final breve y contextual}
 
-{Cierre aprobado calculado al finalizar según BEHAVIOR.md}
+{Cierre aprobado con el sello de última lectura del maestro según BEHAVIOR.md, apartado 2.1, sin recalcular la hora}
 ```
 
 Si hay otra tarea en la misma respuesta, su contenido se sitúa entre la marca de apertura y el encabezado FLUZO. Si el usuario ha aprobado otras marcas, utiliza las vigentes. Si corresponde el recordatorio único posterior a la primera aprobación, intégralo antes del guiño final.
